@@ -1,7 +1,7 @@
 Welcome to the curriculum-flex wiki!
 
 
-
+Consider overlaps/links/integration with other curricula https://github.com/isaqb-org/curriculum-flex/issues/36
 
 ## (Proposal for) New Chapter structure
 
