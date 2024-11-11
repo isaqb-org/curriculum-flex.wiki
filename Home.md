@@ -63,8 +63,11 @@ TOPICS for FUTURE LEARNING GOALS
 ### 3. Chapter 3: Software Modules and the Organisation
 
 LZ 3-1: Conway's Law anhand von Beispielen erklären
+
 LZ 3-2: DDD Context Maps nutzen um AS-IS vs. TO-BE zu erklären (Stakeholder Management)
+
 LZ 3-3: Wechselwirkungen zwischen Organisation und Software Systemen erklären und analysieren
+
 LZ 3-4: Begriffe wie Team-organisation und Socio-technical Architectures einordnen
 
 TOPICS for FUTURE LEARNING GOALS
