@@ -96,10 +96,13 @@ TOPICS for FUTURE LEARNING GOALS
 ### 5. Chapter 5: Deployment & Runtime/ Platform Methods
 
 LZ 5-1: Außerhalb des eigenen Einflussbereiches getroffene Makroarchitekturentscheidungen identifizieren
+
 LZ 5-2: Voraussetzungen und Auswirkungen für Continuous Deployment benennen
+
 LZ 5-3: Unterschiede von IaaS, PaaS, CaaS, FaaS erklären und auswählen
+
 LZ 5-4: Zero Downtime Methodiken und ihre Auswirkungen benennen und auswählen
-- Canary & Blue-Green
+
 LZ 5-5: Unterschiede zwischen Continuous Integration, Continuous Deployment und Continuous Delivery erklären
 
 TOPICS for FUTURE LEARNING GOALS
