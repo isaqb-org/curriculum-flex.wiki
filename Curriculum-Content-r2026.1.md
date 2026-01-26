@@ -21,7 +21,6 @@ https://github.com/isaqb-org/curriculum-flex/milestone/2
 - Motivating factors for Modularization 
   - Parnas
 - Modularization Practices
-  - 
 - Modularization Technologies
   - Integration Concepts (e.g. UI, logic, data layer, module system)
   - Modul
