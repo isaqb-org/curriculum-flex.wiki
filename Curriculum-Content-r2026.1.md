@@ -55,3 +55,91 @@ https://github.com/isaqb-org/curriculum-flex/milestone/2
 3. Write abstract for "FLEX-SOCIO" (Arbeitstitel)
 3. Contact flex-trainers: "Did you update your trainings for r2024.1, yet?" + Intention + "Come to forum" -> Alex
 4. Start Github Discussion thread on the restructuring -> Alex
+
+## Outline from Meeting Falk/Mike 2026-03-03
+
+Just a list of topics - not a complete/concrete proposal for new structure.
+
+### Intro
+
+#### Context:
+
+- production
+- internet-facing applications
+- fast release turnaround
+
+#### Goal: Flexibility to Change The System Later
+
+- modularization to hide decisions, Parnas
+- domain-based vs. technical modularization
+- bounded contexts
+
+#### Distribution
+
+- terminology: microservices, self-contained systems
+- tradeoffs
+- multiple teams
+- horizontal scalability
+
+### Modularization
+
+- module systems (\"ML vs. Java\")
+- interfaces
+- opacity
+- unit tests on the architecture
+- dependency injection
+- role of state for coupling
+- distribution
+
+### Integration
+
+#### Communication
+
+- RPC vs. messaging
+- REST vs. SOAP vs. GraphQL vs. ...
+- inter-process communication
+- DB
+- messaging -\> integration patterns
+- event feeds
+- message broker
+
+#### Data Management
+
+- CAP issues, transactional integrity, isolation levels, \"ACIDRain\"
+- \"NoSQL\" databases and their tradeoffs
+- ACID, BASE
+- CRDTs
+- role of immutability
+
+### Frontend
+
+- micro frontends
+- communication mechanisms
+- integration
+
+### Deployment
+
+- delivery artifacts / containerization
+- reproducibility, infrastructure-as-code
+- managing state between deployments
+
+### Service Operation
+
+#### Ops
+
+- high availability
+- backpressure / flow control
+- platform approaches
+- cloud infrastructure -\> CLOUDINFRA
+
+#### Observability
+
+- events, metrics, state
+- distributed tracing
+- structured events vs. log files
+- business vs. technical events
+- Service-Level Indicators
+
+### Security?
+
+- delegate to WEBSEC
